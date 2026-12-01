@@ -3,17 +3,15 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=200&section=header&text=Nelson%20C%20S&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Creative%20Explorer&descAlignY=60&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=200&section=header&text=Nelson%20C%20S&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Creative%20Explorer&descAlignY=60&descSize=17" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Building+ideas+with+code.;Exploring+Artificial+Intelligence.;Learning+Full+Stack+Development.;Solving+problems%2C+one+line+at+a+time.;Creating+things+beyond+the+screen." alt="Typing SVG" />
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+ideas+with+code.;Exploring+Artificial+Intelligence.;Learning+Full+Stack+Development.;Solving+problems%2C+one+line+at+a+time.;Creating+things+beyond+the+screen." alt="Typing Animation"/>
 </a>
 
 <br/>
 
-<a href="https://github.com/nelsoncsdev">
 <img src="https://komarev.com/ghpvc/?username=nelsoncsdev&label=PROFILE+VIEWS&color=0891b2&style=for-the-badge" alt="Profile Views"/>
-</a>
 
 </div>
 
@@ -25,23 +23,27 @@
 class Nelson:
     def __init__(self):
         self.name = "Nelson C S"
-        self.role = "CS & AI Student"
-        self.college = "Rajalakshmi Engineering College"
-        self.degree = "B.Tech - Artificial Intelligence & ML"
-        self.also = "BS Data Science - IIT Madras"
+        self.role = "Computer Science & AI Student"
+
+        self.education = {
+            "B.Tech": "AI & ML - REC Chennai",
+            "BS": "Data Science - IIT Madras"
+        }
 
         self.languages = ["Python", "C", "SQL"]
         self.learning = ["Full Stack Development"]
+
         self.interests = [
             "Artificial Intelligence",
             "Software Engineering",
             "Competitive Programming",
+            "Research & Innovation",
             "Creative Technology"
         ]
 
-        self.tools = ["Git", "GitHub", "VS Code"]
-        self.creative_side = [
-            "Canva", "Photoshop", "Premiere Pro"
+        self.creative_tools = [
+            "Adobe Photoshop",
+            "Adobe Premiere Pro"
         ]
 
     def current_focus(self):
@@ -50,50 +52,49 @@ class Nelson:
 me = Nelson()
 ```
 
-- 🎓 Pursuing B.Tech in AI & ML at **Rajalakshmi Engineering College, Chennai**.
+- 🎓 Pursuing B.Tech in Artificial Intelligence & Machine Learning at **Rajalakshmi Engineering College, Chennai**.
 - 📚 Pursuing BS in Data Science and Applications at **IIT Madras**.
-- 💻 Learning Full Stack Development.
+- 💻 Currently learning Full Stack Development.
 - 🧠 Practicing Data Structures, Algorithms and Competitive Programming.
 - 🔬 Interested in AI/ML research and real-world problem solving.
 - 🎨 Exploring graphic design, photography and video editing.
 
 ---
 
-## 🛠️ Tech Stack
+## 💻 Tech Stack
 
 ### Programming Languages
 
-<div align="left">
+<p align="left">
 <img src="https://skillicons.dev/icons?i=python,c,mysql&theme=dark" />
-</div>
+</p>
 
 ### Web Development
 
-<div align="left">
+<p align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express&theme=dark" />
-</div>
+</p>
 
-<sub>Currently learning and expanding my full-stack development skills.</sub>
+<sub>Currently exploring full-stack development and expanding my web development skills.</sub>
 
 ### Developer Tools
 
-<div align="left">
+<p align="left">
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-</div>
+</p>
 
 ---
-
 
 ## 🎨 Creative Stack
 
 <p align="left">
-  <a href="https://www.adobe.com/products/photoshop.html">
-    <img src="https://skillicons.dev/icons?i=ps&theme=dark" height="55" alt="Photoshop"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.adobe.com/products/premiere.html">
-    <img src="https://skillicons.dev/icons?i=pr&theme=dark" height="55" alt="Premiere Pro"/>
-  </a>
+<a href="https://www.adobe.com/products/photoshop.html">
+<img src="https://skillicons.dev/icons?i=ps&theme=dark" height="55" alt="Adobe Photoshop"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://www.adobe.com/products/premiere.html">
+<img src="https://skillicons.dev/icons?i=pr&theme=dark" height="55" alt="Adobe Premiere Pro"/>
+</a>
 </p>
 
 <sub>Adobe Photoshop & Premiere Pro — Currently learning</sub>
@@ -105,29 +106,28 @@ me = Nelson()
 <div align="center">
 
 <a href="https://leetcode.com/u/2trFSEOKF2/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+<img src="https://skillicons.dev/icons?i=leetcode&theme=dark" height="50" alt="LeetCode"/>
 </a>
-
+&nbsp;&nbsp;
 <a href="https://codeforces.com/profile/nelson.cs">
-<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+<img src="https://skillicons.dev/icons?i=codeforces&theme=dark" height="50" alt="Codeforces"/>
 </a>
-
+&nbsp;&nbsp;
 <a href="https://www.codechef.com/users/nelson_cs">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+<img src="https://skillicons.dev/icons?i=codechef&theme=dark" height="50" alt="CodeChef"/>
 </a>
 
 <br/><br/>
 
 <a href="https://leetcode.com/u/2trFSEOKF2/">
-<img src="https://leetcard.jacoblin.cool/2trFSEOKF2?theme=dark&font=Fira%20Code&ext=contest" width="500" alt="LeetCode Stats"/>
+<img src="https://leetcard.jacoblin.cool/2trFSEOKF2?theme=dark&font=Fira%20Code&ext=contest" width="500" alt="LeetCode Statistics"/>
 </a>
 
 </div>
 
 ---
 
-
-<h2 align="center">📊 GitHub Analytics</h2>
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -156,20 +156,28 @@ me = Nelson()
 <div align="center">
 
 <a href="https://www.linkedin.com/in/nelson-cs/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="50" alt="LinkedIn"/>
 </a>
-
+&nbsp;&nbsp;
 <a href="https://www.instagram.com/_nelson.cs_/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+<img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="50" alt="Instagram"/>
 </a>
-
+&nbsp;&nbsp;
 <a href="mailto:nelson.challatur@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="50" alt="Email"/>
 </a>
 
 <br/><br/>
 
-**Let's connect, collaborate and build something meaningful!**
+**Email:** [nelson.challatur@gmail.com](mailto:nelson.challatur@gmail.com)
+
+**LinkedIn:** [nelson-cs](https://www.linkedin.com/in/nelson-cs/)
+
+**Instagram:** [@_nelson.cs_](https://www.instagram.com/_nelson.cs_/)
+
+<br/>
+
+*Let's connect, collaborate and build something meaningful!*
 
 </div>
 
