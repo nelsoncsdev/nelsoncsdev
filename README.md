@@ -79,7 +79,7 @@ class Nelson:
 
 <p align="center">
 <a href="https://leetcode.com/u/nelson_cs/">
-<img src="https://leetcard.jacoblin.cool/nelson_cs?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode Stats" />
+<img src="https://leetcard.jacoblin.cool/nelson_cs?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode Stats"/>
 </a>
 </p>
 
@@ -87,17 +87,24 @@ class Nelson:
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nelsoncsdev&theme=github_dark" alt="GitHub Profile Details"/>
-</p>
+### GitHub Statistics
 
 <p align="center">
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nelsoncsdev&theme=github_dark" alt="GitHub Stats"/>
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nelsoncsdev&theme=github_dark" alt="Most Commit Languages"/>
+<a href="https://github.com/nelsoncsdev">
+<img src="https://github-stats-extended.vercel.app/api?username=nelsoncsdev&show_icons=true&theme=github_dark&hide_border=true" height="180" alt="GitHub Stats"/>
+</a>
 </p>
 
+### Most Used Languages
+
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=nelsoncsdev&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nelsoncsdev&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="180" alt="Most Used Languages"/>
+</p>
+
+### Contribution Activity
+
+<p align="center">
+<img src="./github-metrics.svg" width="100%" alt="GitHub Metrics"/>
 </p>
 
 ---
