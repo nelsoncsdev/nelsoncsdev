@@ -83,25 +83,20 @@ me = Nelson()
 
 ---
 
+
 ## 🎨 Creative Stack
 
-<div align="left">
+<p align="left">
+  <a href="https://www.adobe.com/products/photoshop.html">
+    <img src="https://skillicons.dev/icons?i=ps&theme=dark" height="55" alt="Photoshop"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.adobe.com/products/premiere.html">
+    <img src="https://skillicons.dev/icons?i=pr&theme=dark" height="55" alt="Premiere Pro"/>
+  </a>
+</p>
 
-<a href="https://www.canva.com/">
-<img src="https://cdn.simpleicons.org/canva/00C4CC" height="48" alt="Canva"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.adobe.com/products/photoshop.html">
-<img src="https://cdn.simpleicons.org/adobephotoshop/31A8FF" height="48" alt="Adobe Photoshop"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.adobe.com/products/premiere.html">
-<img src="https://cdn.simpleicons.org/adobepremierepro/9999FF" height="48" alt="Adobe Premiere Pro"/>
-</a>
-
-</div>
-
-<sub>Canva — Practical experience | Photoshop & Premiere Pro — Currently learning</sub>
+<sub>Adobe Photoshop & Premiere Pro — Currently learning</sub>
 
 ---
 
@@ -131,17 +126,16 @@ me = Nelson()
 
 ---
 
-## 📊 GitHub Analytics
+
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=nelsoncsdev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nelsoncsdev&theme=tokyonight" width="100%" alt="GitHub Profile Summary"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nelsoncsdev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+<br/><br/>
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=nelsoncsdev&theme=tokyonight&hide_border=true" width="65%" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=nelsoncsdev&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
 
 </div>
 
